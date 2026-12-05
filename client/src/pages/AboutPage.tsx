@@ -34,7 +34,7 @@ export const AboutPage: React.FC = () => {
           <p className="text-slate-600 dark:text-slate-300 text-sm sm:text-base leading-relaxed">
             An enterprise-grade, high-concurrency retail and lending platform created as an open-source contribution by{' '}
             <a
-              href="https://www.linkedin.com/in/vishalprajapati2k25/"
+              href="https://www.linkedin.com/in/vprajapati-dev/"
               target="_blank"
               rel="noopener noreferrer"
               className="text-amber-600 dark:text-amber-400 font-extrabold hover:underline inline-flex items-center gap-1"
@@ -48,7 +48,7 @@ export const AboutPage: React.FC = () => {
 
           <div className="pt-2 flex flex-wrap items-center gap-3">
             <a
-              href="https://www.linkedin.com/in/vishalprajapati2k25/"
+              href="https://www.linkedin.com/in/vprajapati-dev/"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-xs shadow-lg shadow-blue-600/30 transition-all"

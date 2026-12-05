@@ -152,7 +152,7 @@ export const Footer: React.FC = () => {
           <p className="flex items-center gap-1.5">
             <span>Open Source Contribution by</span>
             <a
-              href="https://www.linkedin.com/in/vishalprajapati2k25/"
+              href="https://www.linkedin.com/in/vprajapati-dev/"
               target="_blank"
               rel="noopener noreferrer"
               className="text-indigo-600 dark:text-indigo-400 hover:underline font-bold transition-colors"

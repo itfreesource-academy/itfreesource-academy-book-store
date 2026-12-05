@@ -20,7 +20,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.itfreesource.bookstore.ui.theme.*
 
-private const val LINKEDIN_URL = "https://www.linkedin.com/in/vishalprajapati2k25/"
+private const val LINKEDIN_URL = "https://www.linkedin.com/in/vprajapati-dev/"
 
 /**
  * Persistent attribution footer shown at the very bottom of the app,
